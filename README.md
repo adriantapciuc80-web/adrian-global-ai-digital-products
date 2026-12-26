@@ -2,7 +2,8 @@
 
 Practical digital products for small businesses, freelancers, agencies and teams: AI workflow guides, prompt libraries, business templates, trackers and local software. Sold by **UNITED ADMINISTRATION & SERVICES GROUP LTD (Company No. 16927552, England and Wales), trading as ADRIAN GLOBAL AI TAPCIUC**.
 
-**Product catalogue page:** https://adrian-global-ai-digital-products.vercel.app/
+**Product catalogue page:** https://adrian-global-ai-digital-products.vercel.app/  
+**Sitemap (catalogue and product pages):** https://adrian-global-ai-digital-products.vercel.app/sitemap.xml
 
 Products are digital downloads (ZIP with PDF guides, CSV templates and, where stated, software) with secure checkout through Stripe. Most products are a one-time fixed price in GBP; the Entry Starter sales kit, the Customer Support kit and the SaaS Subscription & Licence Spend Audit Kit let the customer choose the amount (GBP or EUR checkout); the Contract Renewal and Supplier Onboarding kits each have one checkout link that accepts GBP or EUR. No subscriptions.
 
@@ -45,6 +46,7 @@ Our existing digital kit for checking the quality of AI workflows. See the produ
 Complete bundle: the 20-page 2027 AI Business Automation & Growth Playbook (5-pillar framework, 52 structured prompts, 30-day zero-budget roadmap, KPI scorecard) plus 50 additional AI automation prompts with a built-in workflow ROI tracker. ZIP download with PDF, CSV, usage guide and licence.
 
 **Buy (£19.00, one-time, Stripe):** https://buy.stripe.com/7sYcN43bS6eJbnLcG23oA01
+**Product page:** https://adrian-global-ai-digital-products.vercel.app/products/playbook-bundle.html  
 
 <a id="uk-eu-ops-kit"></a>
 
@@ -55,6 +57,7 @@ Complete bundle: the 20-page 2027 AI Business Automation & Growth Playbook (5-pi
 Operations kit for UK and EU small businesses: 14-page AI operations guide, 60 business prompts (sales, client onboarding, customer support, invoicing & operations, compliance checklists) and a 12-month KPI and cash-flow tracker with formulas. ZIP download. General guidance, not legal or tax advice.
 
 **Buy (£29.00, one-time, Stripe):** https://buy.stripe.com/aFabJ07s8fPjajHcG23oA02
+**Product page:** https://adrian-global-ai-digital-products.vercel.app/products/uk-eu-ops-kit.html  
 
 <a id="eu-invoice-reconciler"></a>
 
@@ -65,6 +68,7 @@ Operations kit for UK and EU small businesses: 14-page AI operations guide, 60 b
 Local software (Python 3.9+, Windows/macOS/Linux) that matches invoices to bank payments in EUR, USD and GBP, uses ECB daily reference rates or offline fallback rates, flags overdue, partial, overpaid and duplicate items, and produces HTML, Markdown, CSV and JSON reports with a SHA-256 integrity hash. Includes sample data and sample reports. Runs on your computer; no subscription.
 
 **Buy (£49.00, one-time, Stripe):** https://buy.stripe.com/dRmaEW8wcfPjbnL6hE3oA03
+**Product page:** https://adrian-global-ai-digital-products.vercel.app/products/eu-invoice-reconciler.html  
 
 <a id="freelancer-onboarding-system"></a>
 
@@ -75,6 +79,7 @@ Local software (Python 3.9+, Windows/macOS/Linux) that matches invoices to bank 
 Client onboarding and proposal system for freelancers and small agencies: 23-page guide (discovery calls, scope of work, pricing tiers, milestone billing, revision guardrails, handoff checklists), ready-to-use Proposal, Statement of Work, Change Request and Kickoff Checklist templates, and a client pipeline and project pricing calculator with formulas for margin, effective hourly rate and milestone tracking. ZIP download. General business guidance, not legal advice.
 
 **Buy (£24.00, one-time, Stripe):** https://buy.stripe.com/00w14m4fWfPj8bzeOa3oA04
+**Product page:** https://adrian-global-ai-digital-products.vercel.app/products/freelancer-onboarding-system.html  
 
 <a id="uk-ltd-admin-organizer"></a>
 
@@ -85,6 +90,7 @@ Client onboarding and proposal system for freelancers and small agencies: 23-pag
 Administrative organizer for new UK limited companies: 17-page guide covering Companies House records, Confirmation Statement (CS01) preparation, annual accounts and CT600 timelines, director expense records, invoice numbering and bookkeeping hygiene, plus a 12-month compliance calendar and checklist and a director expenses and invoice log with formulas. ZIP download. General administrative organisation guidance, not regulated legal, tax or accounting advice.
 
 **Buy (£29.00, one-time, Stripe):** https://buy.stripe.com/bJe3cu6o4auZ8bzeOa3oA05
+**Product page:** https://adrian-global-ai-digital-products.vercel.app/products/uk-ltd-admin-organizer.html  
 
 <a id="short-form-growth-playbook"></a>
 
@@ -95,6 +101,7 @@ Administrative organizer for new UK limited companies: 17-page guide covering Co
 Practical playbook for TikTok and YouTube Shorts: 18-page guide on 9:16 hooks, script pacing, batch production on a zero budget, calls to action that lead to checkout, and retention diagnostics, plus 60 original hooks with 30-second script outlines and a 30-day content calendar and metrics tracker with formulas for engagement, click-through and conversion rates. ZIP download. No views, followers or sales guaranteed.
 
 **Buy (£19.00, one-time, Stripe):** https://buy.stripe.com/00w8wO13Kbz30J7axU3oA06
+**Product page:** https://adrian-global-ai-digital-products.vercel.app/products/short-form-growth-playbook.html  
 
 <a id="ecommerce-conversion-pricing-toolkit"></a>
 
@@ -105,6 +112,7 @@ Practical playbook for TikTok and YouTube Shorts: 18-page guide on 9:16 hooks, s
 Conversion and pricing toolkit for small online stores selling digital products: 20-page guide on product positioning, product pages, tier and bundle pricing, discounts, payment fees, margins and breakeven volume, checkout friction audits, Stripe Payment Links funnel optimisation, post-purchase delivery and conversion diagnostics; a pricing tier and margin calculator with formulas for gross/net revenue, card-region fee modelling, bundle elasticity scenarios and breakeven; and a 50-point storefront conversion and trust audit with completion percentages. ZIP download. General business guidance; no sales or conversion results guaranteed.
 
 **Buy (£24.00, one-time, Stripe):** https://buy.stripe.com/00wcN49AgfPj77vgWi3oA08
+**Product page:** https://adrian-global-ai-digital-products.vercel.app/products/ecommerce-conversion-pricing-toolkit.html  
 
 <a id="b2b-outreach-invoice-playbook"></a>
 
@@ -115,6 +123,7 @@ Conversion and pricing toolkit for small online stores selling digital products:
 Playbook for consultants, agencies and service businesses: 20-page guide on defining an offer and ideal client, responsible prospect lists, an overview of compliant B2B prospecting in the UK and EU, cold email and LinkedIn cadences without spam, discovery-to-proposal workflow, and direct bank and SEPA invoicing and payment follow-up; 45 original English outreach and follow-up templates; and a sales pipeline and invoice tracker with formulas for pipeline value by stage, weighted forecast, collection rate and overdue aging. ZIP download. General business guidance, not legal advice; no sales or revenue guaranteed.
 
 **Buy (£34.00, one-time, Stripe):** https://buy.stripe.com/bJecN43bS7iN2Rf7lI3oA09
+**Product page:** https://adrian-global-ai-digital-products.vercel.app/products/b2b-outreach-invoice-playbook.html  
 
 <a id="ai-prompt-qa-system-teams"></a>
 
@@ -125,6 +134,7 @@ Playbook for consultants, agencies and service businesses: 20-page guide on defi
 Quality system for teams using AI assistants: 20-page guide on structured prompt architecture, context and inputs, output formats, hallucination checks, evaluation sets, regression evaluation rubrics, prompt versioning, SOPs, team governance and acceptable use; 80 structured prompt patterns for research, operations, customer support, QA, finance administration and content; and a prompt QA evaluation scorecard with formulas for weighted rubric scoring, pass/fail thresholds and version-over-version quality tracking. ZIP download. AI outputs need human review; no accuracy or productivity results guaranteed.
 
 **Buy (£29.00, one-time, Stripe):** https://buy.stripe.com/5kQeVc27OgTn9fD21o3oA0a
+**Product page:** https://adrian-global-ai-digital-products.vercel.app/products/ai-prompt-qa-system-teams.html  
 
 <a id="ai-sales-outreach-conversion-kit-2027"></a>
 
@@ -136,6 +146,7 @@ Entry starter sales kit for founders, freelancers and small agencies: 16-page PD
 
 **Choose your price, pay in GBP (Stripe):** https://buy.stripe.com/bJe6oG13KfPj9fD49w3oA0b  
 **Choose your price, pay in EUR (Stripe):** https://buy.stripe.com/5kQ7sK8wc8mRdvT35s3oA0c
+**Product page:** https://adrian-global-ai-digital-products.vercel.app/products/ai-sales-outreach-conversion-kit-2027.html  
 
 <a id="ai-customer-support-helpdesk-kit-2027"></a>
 
@@ -147,6 +158,7 @@ Customer support kit for e-commerce stores, agencies and small businesses: 16-pa
 
 **Choose your price, pay in GBP (Stripe):** https://buy.stripe.com/bJefZgbIo7iN2RfcG23oA0d  
 **Choose your price, pay in EUR (Stripe):** https://buy.stripe.com/14A4gydQw1Yt8bz9tQ3oA0e
+**Product page:** https://adrian-global-ai-digital-products.vercel.app/products/ai-customer-support-helpdesk-kit-2027.html  
 
 <a id="contract-renewal-notice-period-control-system"></a>
 
@@ -157,6 +169,7 @@ Customer support kit for e-commerce stores, agencies and small businesses: 16-pa
 Offline tool (Python 3.9+, Windows/macOS/Linux) that reads a contract register CSV and calculates each contract's notice deadline, days remaining and action status (notice deadline missed, due now, prepare, review before renewal, data issue), rolling auto-renewing contracts forward by their renewal term. Produces CSV, HTML, Markdown and JSON reports. Includes a 15-page guide, register template, renewal decision log, clause review worksheet, 5 letter/email templates and sample data. Runs locally; no subscription. Administrative tool, not legal advice.
 
 **Buy (£39.00 or €45.00, one-time, Stripe — one link for both currencies):** https://buy.stripe.com/cNidR83bSgTngI5gWi3oA0f
+**Product page:** https://adrian-global-ai-digital-products.vercel.app/products/contract-renewal-notice-period-control-system.html  
 
 <a id="supplier-onboarding-due-diligence-kit"></a>
 
@@ -167,6 +180,7 @@ Offline tool (Python 3.9+, Windows/macOS/Linux) that reads a contract register C
 Offline scoring tool (Python 3.9+, Windows/macOS/Linux) that combines supplier, document and score CSV files with 9 weighted due-diligence criteria to produce a weighted score, document completeness, expired/expiring document flags, risk band (LOW / MEDIUM / HIGH / INCOMPLETE) and a decision suggestion for the approver. CSV, HTML, Markdown and JSON reports. Includes a 17-page guide with a 0-5 scoring rubric, 20-question supplier questionnaire, document checklist by supplier type, approval record and sample data. Scores only recorded information; performs no external checks. Not legal advice.
 
 **Buy (£34.00 or €39.00, one-time, Stripe — one link for both currencies):** https://buy.stripe.com/14A7sKh2IgTn3Vj21o3oA0g
+**Product page:** https://adrian-global-ai-digital-products.vercel.app/products/supplier-onboarding-due-diligence-kit.html  
 
 <a id="saas-subscription-licence-spend-audit-kit"></a>
 
@@ -178,6 +192,7 @@ Offline audit tool (Python 3.9+, Windows/macOS/Linux) that reads a subscription 
 
 **Choose your price, pay in GBP (Stripe):** https://buy.stripe.com/dRm28qcMs5aFfE19tQ3oA0h  
 **Choose your price, pay in EUR (Stripe):** https://buy.stripe.com/bJedR827O7iNbnL7lI3oA0i
+**Product page:** https://adrian-global-ai-digital-products.vercel.app/products/saas-subscription-licence-spend-audit-kit.html  
 
 ## Which product fits which need?
 
