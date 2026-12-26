@@ -150,7 +150,7 @@ Entry starter sales kit for founders, freelancers and small agencies: 16-page PD
 ## Licence, delivery and refunds
 
 - **Licence:** non-exclusive, non-transferable licence for personal or internal business use within one organisation. Resale, sharing or redistribution of the files is not allowed.
-- **Delivery:** digital download after payment through Stripe; Stripe sends a payment receipt by email. If a download does not work, contact support with the receipt reference.
+- **Delivery:** digital product files. After payment, Stripe sends a payment receipt by email. If you have not received the files, contact support with your receipt reference.
 - **Refunds:** full refund if cancelled before download. If files are faulty, incomplete or not as described, contact support within 14 calendar days of purchase. UK consumer rights for faulty digital content are not affected.
 - **Support:** adriantapciuc.uk@yahoo.com
 
