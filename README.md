@@ -4,7 +4,7 @@ Practical digital products for small businesses, freelancers, agencies and teams
 
 **Product catalogue page:** https://adrian-global-ai-digital-products.vercel.app/
 
-Every product is a one-time purchase in GBP with secure checkout through Stripe. Digital download (ZIP with PDF guides, CSV templates and, where stated, software). No subscriptions.
+Products are digital downloads (ZIP with PDF guides, CSV templates and, where stated, software) with secure checkout through Stripe. Most products are a one-time fixed price in GBP; the Entry Starter kit lets the customer choose the amount. No subscriptions.
 
 > General business resources, not legal, tax, accounting or financial advice. AI output should be checked by a person before use. No income, sales, views or other results are guaranteed.
 
@@ -22,6 +22,7 @@ Every product is a one-time purchase in GBP with secure checkout through Stripe.
 | 8 | [E-Commerce & Digital Store Conversion & Pricing Toolkit](#ecommerce-conversion-pricing-toolkit) | £24.00 | [Buy on Stripe](https://buy.stripe.com/00wcN49AgfPj77vgWi3oA08) |
 | 9 | [B2B Cold Outreach & Direct-SEPA Invoice Sales Playbook](#b2b-outreach-invoice-playbook) | £34.00 | [Buy on Stripe](https://buy.stripe.com/bJecN43bS7iN2Rf7lI3oA09) |
 | 10 | [AI Prompt Engineering & Quality Audit System for Teams](#ai-prompt-qa-system-teams) | £29.00 | [Buy on Stripe](https://buy.stripe.com/5kQeVc27OgTn9fD21o3oA0a) |
+| 11 | [AI Sales & Cold Outreach Conversion Kit 2027 — Entry Starter (Choose Your Price)](#ai-sales-outreach-conversion-kit-2027) | Choose your price — suggested £17 / €19 (min £5 / €5) | [Pay in GBP](https://buy.stripe.com/bJe6oG13KfPj9fD49w3oA0b) · [Pay in EUR](https://buy.stripe.com/5kQ7sK8wc8mRdvT35s3oA0c) |
 
 <a id="quality-kit"></a>
 
@@ -121,6 +122,17 @@ Quality system for teams using AI assistants: 20-page guide on structured prompt
 
 **Buy (£29.00, one-time, Stripe):** https://buy.stripe.com/5kQeVc27OgTn9fD21o3oA0a
 
+<a id="ai-sales-outreach-conversion-kit-2027"></a>
+
+### 11. AI Sales & Cold Outreach Conversion Kit 2027 — Entry Starter (Choose Your Price) — Choose your price (suggested £17 / €19, minimum £5 / €5)
+
+![AI Sales & Cold Outreach Conversion Kit 2027 — Entry Starter (Choose Your Price) cover](https://adrian-global-ai-digital-products.vercel.app/covers/ai-sales-outreach-conversion-kit-2027.jpg)
+
+Entry starter sales kit for founders, freelancers and small agencies: 16-page PDF guide with 40 ethical B2B outreach templates and 40 matching AI prompts, plus a CSV pipeline tracker. One-time purchase; the customer chooses the amount (minimum £5 / €5; suggested £17 / €19). No sales or results are guaranteed.
+
+**Choose your price, pay in GBP (Stripe):** https://buy.stripe.com/bJe6oG13KfPj9fD49w3oA0b  
+**Choose your price, pay in EUR (Stripe):** https://buy.stripe.com/5kQ7sK8wc8mRdvT35s3oA0c
+
 ## Which product fits which need?
 
 - **Starting with AI in a small business:** AI Business Automation Playbook 2027 (Complete Bundle).
@@ -130,7 +142,8 @@ Quality system for teams using AI assistants: 20-page guide on structured prompt
 - **New UK limited companies (admin organisation):** UK Limited Company First-Year Admin & Compliance Organizer.
 - **TikTok and YouTube Shorts planning:** Short-Form Video & Organic Social Growth Playbook.
 - **Small online stores selling digital products:** E-Commerce & Digital Store Conversion & Pricing Toolkit.
-- **B2B sales outreach and invoicing:** B2B Cold Outreach & Direct-SEPA Invoice Sales Playbook.
+- **B2B sales outreach and invoicing (full playbook):** B2B Cold Outreach & Direct-SEPA Invoice Sales Playbook.
+- **Getting started with sales outreach at a price you choose:** AI Sales & Cold Outreach Conversion Kit 2027 — Entry Starter.
 - **Teams checking AI output quality:** AI Prompt Engineering & Quality Audit System for Teams.
 - **Checking AI workflow quality:** AI Workflow Quality Kit.
 
