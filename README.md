@@ -4,7 +4,7 @@ Practical digital products for small businesses, freelancers, agencies and teams
 
 **Product catalogue page:** https://adrian-global-ai-digital-products.vercel.app/
 
-Products are digital downloads (ZIP with PDF guides, CSV templates and, where stated, software) with secure checkout through Stripe. Most products are a one-time fixed price in GBP; the Entry Starter sales kit and the Customer Support kit let the customer choose the amount (GBP or EUR checkout). No subscriptions.
+Products are digital downloads (ZIP with PDF guides, CSV templates and, where stated, software) with secure checkout through Stripe. Most products are a one-time fixed price in GBP; the Entry Starter sales kit, the Customer Support kit and the SaaS Subscription & Licence Spend Audit Kit let the customer choose the amount (GBP or EUR checkout); the Contract Renewal and Supplier Onboarding kits each have one checkout link that accepts GBP or EUR. No subscriptions.
 
 > General business resources, not legal, tax, accounting or financial advice. AI output should be checked by a person before use. No income, sales, views or other results are guaranteed.
 
@@ -24,6 +24,9 @@ Products are digital downloads (ZIP with PDF guides, CSV templates and, where st
 | 10 | [AI Prompt Engineering & Quality Audit System for Teams](#ai-prompt-qa-system-teams) | £29.00 | [Buy on Stripe](https://buy.stripe.com/5kQeVc27OgTn9fD21o3oA0a) |
 | 11 | [AI Sales & Cold Outreach Conversion Kit 2027 — Entry Starter (Choose Your Price)](#ai-sales-outreach-conversion-kit-2027) | Choose your price — suggested £17 / €19 (min £5 / €5) | [Pay in GBP](https://buy.stripe.com/bJe6oG13KfPj9fD49w3oA0b) · [Pay in EUR](https://buy.stripe.com/5kQ7sK8wc8mRdvT35s3oA0c) |
 | 12 | [AI Customer Support & Helpdesk Automation Kit 2027 (Choose Your Price)](#ai-customer-support-helpdesk-kit-2027) | Choose your price — suggested £8 / €9 (min £5 / €5) | [Pay in GBP](https://buy.stripe.com/bJefZgbIo7iN2RfcG23oA0d) · [Pay in EUR](https://buy.stripe.com/14A4gydQw1Yt8bz9tQ3oA0e) |
+| 13 | [Contract Renewal & Notice-Period Control System (Offline Tracker + Templates)](#contract-renewal-notice-period-control-system) | £39.00 / €45.00 | [Buy on Stripe (£ / €)](https://buy.stripe.com/cNidR83bSgTngI5gWi3oA0f) |
+| 14 | [Supplier Onboarding & Due-Diligence Scoring Kit (Offline Scoring Tool + Templates)](#supplier-onboarding-due-diligence-kit) | £34.00 / €39.00 | [Buy on Stripe (£ / €)](https://buy.stripe.com/14A7sKh2IgTn3Vj21o3oA0g) |
+| 15 | [SaaS Subscription & Licence Spend Audit Kit (Offline Audit Tool + Templates) — Choose Your Price](#saas-subscription-licence-spend-audit-kit) | Choose your price — suggested £19 / €22 (min £7 / €8) | [Pay in GBP](https://buy.stripe.com/dRm28qcMs5aFfE19tQ3oA0h) · [Pay in EUR](https://buy.stripe.com/bJedR827O7iNbnL7lI3oA0i) |
 
 <a id="quality-kit"></a>
 
@@ -145,6 +148,37 @@ Customer support kit for e-commerce stores, agencies and small businesses: 16-pa
 **Choose your price, pay in GBP (Stripe):** https://buy.stripe.com/bJefZgbIo7iN2RfcG23oA0d  
 **Choose your price, pay in EUR (Stripe):** https://buy.stripe.com/14A4gydQw1Yt8bz9tQ3oA0e
 
+<a id="contract-renewal-notice-period-control-system"></a>
+
+### 13. Contract Renewal & Notice-Period Control System (Offline Tracker + Templates) — £39.00 / €45.00
+
+![Contract Renewal & Notice-Period Control System (Offline Tracker + Templates) cover](https://adrian-global-ai-digital-products.vercel.app/covers/contract-renewal-notice-period-control-system.jpg)
+
+Offline tool (Python 3.9+, Windows/macOS/Linux) that reads a contract register CSV and calculates each contract's notice deadline, days remaining and action status (notice deadline missed, due now, prepare, review before renewal, data issue), rolling auto-renewing contracts forward by their renewal term. Produces CSV, HTML, Markdown and JSON reports. Includes a 15-page guide, register template, renewal decision log, clause review worksheet, 5 letter/email templates and sample data. Runs locally; no subscription. Administrative tool, not legal advice.
+
+**Buy (£39.00 or €45.00, one-time, Stripe — one link for both currencies):** https://buy.stripe.com/cNidR83bSgTngI5gWi3oA0f
+
+<a id="supplier-onboarding-due-diligence-kit"></a>
+
+### 14. Supplier Onboarding & Due-Diligence Scoring Kit (Offline Scoring Tool + Templates) — £34.00 / €39.00
+
+![Supplier Onboarding & Due-Diligence Scoring Kit (Offline Scoring Tool + Templates) cover](https://adrian-global-ai-digital-products.vercel.app/covers/supplier-onboarding-due-diligence-kit.jpg)
+
+Offline scoring tool (Python 3.9+, Windows/macOS/Linux) that combines supplier, document and score CSV files with 9 weighted due-diligence criteria to produce a weighted score, document completeness, expired/expiring document flags, risk band (LOW / MEDIUM / HIGH / INCOMPLETE) and a decision suggestion for the approver. CSV, HTML, Markdown and JSON reports. Includes a 17-page guide with a 0-5 scoring rubric, 20-question supplier questionnaire, document checklist by supplier type, approval record and sample data. Scores only recorded information; performs no external checks. Not legal advice.
+
+**Buy (£34.00 or €39.00, one-time, Stripe — one link for both currencies):** https://buy.stripe.com/14A7sKh2IgTn3Vj21o3oA0g
+
+<a id="saas-subscription-licence-spend-audit-kit"></a>
+
+### 15. SaaS Subscription & Licence Spend Audit Kit (Offline Audit Tool + Templates) — Choose your price (suggested £19 / €22, minimum £7 / €8)
+
+![SaaS Subscription & Licence Spend Audit Kit (Offline Audit Tool + Templates) — Choose Your Price cover](https://adrian-global-ai-digital-products.vercel.app/covers/saas-subscription-licence-spend-audit-kit.jpg)
+
+Offline audit tool (Python 3.9+, Windows/macOS/Linux) that reads a subscription inventory CSV and calculates annual cost per currency, seat utilisation, unused seats and their estimated annual cost, renewal dates and notice deadlines, and flags unused seats, low usage, missing owners, possible overlapping tools in the same category, upcoming renewals, notice deadlines and price increases. CSV, HTML, Markdown and JSON reports. Includes a 15-page guide, inventory template, review log, renewal negotiation planner, software request form and sample data. Customer chooses the price (suggested £19 / €22, minimum £7 / €8). Estimates depend on your inventory; no savings guaranteed.
+
+**Choose your price, pay in GBP (Stripe):** https://buy.stripe.com/dRm28qcMs5aFfE19tQ3oA0h  
+**Choose your price, pay in EUR (Stripe):** https://buy.stripe.com/bJedR827O7iNbnL7lI3oA0i
+
 ## Which product fits which need?
 
 - **Starting with AI in a small business:** AI Business Automation Playbook 2027 (Complete Bundle).
@@ -157,6 +191,9 @@ Customer support kit for e-commerce stores, agencies and small businesses: 16-pa
 - **B2B sales outreach and invoicing (full playbook):** B2B Cold Outreach & Direct-SEPA Invoice Sales Playbook.
 - **Getting started with sales outreach at a price you choose:** AI Sales & Cold Outreach Conversion Kit 2027 — Entry Starter.
 - **Customer support replies and helpdesk tracking at a price you choose:** AI Customer Support & Helpdesk Automation Kit 2027.
+- **Tracking contract renewals and notice periods:** Contract Renewal & Notice-Period Control System.
+- **Onboarding and scoring suppliers:** Supplier Onboarding & Due-Diligence Scoring Kit.
+- **Reviewing software subscriptions and licences at a price you choose:** SaaS Subscription & Licence Spend Audit Kit.
 - **Teams checking AI output quality:** AI Prompt Engineering & Quality Audit System for Teams.
 - **Checking AI workflow quality:** AI Workflow Quality Kit.
 
