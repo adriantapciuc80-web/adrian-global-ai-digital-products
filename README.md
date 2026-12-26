@@ -4,7 +4,7 @@ Practical digital products for small businesses, freelancers, agencies and teams
 
 **Product catalogue page:** https://adrian-global-ai-digital-products.vercel.app/
 
-Products are digital downloads (ZIP with PDF guides, CSV templates and, where stated, software) with secure checkout through Stripe. Most products are a one-time fixed price in GBP; the Entry Starter kit lets the customer choose the amount. No subscriptions.
+Products are digital downloads (ZIP with PDF guides, CSV templates and, where stated, software) with secure checkout through Stripe. Most products are a one-time fixed price in GBP; the Entry Starter sales kit and the Customer Support kit let the customer choose the amount (GBP or EUR checkout). No subscriptions.
 
 > General business resources, not legal, tax, accounting or financial advice. AI output should be checked by a person before use. No income, sales, views or other results are guaranteed.
 
@@ -23,6 +23,7 @@ Products are digital downloads (ZIP with PDF guides, CSV templates and, where st
 | 9 | [B2B Cold Outreach & Direct-SEPA Invoice Sales Playbook](#b2b-outreach-invoice-playbook) | £34.00 | [Buy on Stripe](https://buy.stripe.com/bJecN43bS7iN2Rf7lI3oA09) |
 | 10 | [AI Prompt Engineering & Quality Audit System for Teams](#ai-prompt-qa-system-teams) | £29.00 | [Buy on Stripe](https://buy.stripe.com/5kQeVc27OgTn9fD21o3oA0a) |
 | 11 | [AI Sales & Cold Outreach Conversion Kit 2027 — Entry Starter (Choose Your Price)](#ai-sales-outreach-conversion-kit-2027) | Choose your price — suggested £17 / €19 (min £5 / €5) | [Pay in GBP](https://buy.stripe.com/bJe6oG13KfPj9fD49w3oA0b) · [Pay in EUR](https://buy.stripe.com/5kQ7sK8wc8mRdvT35s3oA0c) |
+| 12 | [AI Customer Support & Helpdesk Automation Kit 2027 (Choose Your Price)](#ai-customer-support-helpdesk-kit-2027) | Choose your price — suggested £8 / €9 (min £5 / €5) | [Pay in GBP](https://buy.stripe.com/bJefZgbIo7iN2RfcG23oA0d) · [Pay in EUR](https://buy.stripe.com/14A4gydQw1Yt8bz9tQ3oA0e) |
 
 <a id="quality-kit"></a>
 
@@ -133,6 +134,17 @@ Entry starter sales kit for founders, freelancers and small agencies: 16-page PD
 **Choose your price, pay in GBP (Stripe):** https://buy.stripe.com/bJe6oG13KfPj9fD49w3oA0b  
 **Choose your price, pay in EUR (Stripe):** https://buy.stripe.com/5kQ7sK8wc8mRdvT35s3oA0c
 
+<a id="ai-customer-support-helpdesk-kit-2027"></a>
+
+### 12. AI Customer Support & Helpdesk Automation Kit 2027 (Choose Your Price) — Choose your price (suggested £8 / €9, minimum £5 / €5)
+
+![AI Customer Support & Helpdesk Automation Kit 2027 (Choose Your Price) cover](https://adrian-global-ai-digital-products.vercel.app/covers/ai-customer-support-helpdesk-kit-2027.jpg)
+
+Customer support kit for e-commerce stores, agencies and small businesses: 16-page PDF guide with 50 customer support replies and 50 matching AI prompts, a 5-tier triage system, plus a CSV SLA & CSAT tracker. One-time purchase; the customer chooses the amount (minimum £5 / €5; suggested £8 / €9). No results are guaranteed.
+
+**Choose your price, pay in GBP (Stripe):** https://buy.stripe.com/bJefZgbIo7iN2RfcG23oA0d  
+**Choose your price, pay in EUR (Stripe):** https://buy.stripe.com/14A4gydQw1Yt8bz9tQ3oA0e
+
 ## Which product fits which need?
 
 - **Starting with AI in a small business:** AI Business Automation Playbook 2027 (Complete Bundle).
@@ -144,13 +156,14 @@ Entry starter sales kit for founders, freelancers and small agencies: 16-page PD
 - **Small online stores selling digital products:** E-Commerce & Digital Store Conversion & Pricing Toolkit.
 - **B2B sales outreach and invoicing (full playbook):** B2B Cold Outreach & Direct-SEPA Invoice Sales Playbook.
 - **Getting started with sales outreach at a price you choose:** AI Sales & Cold Outreach Conversion Kit 2027 — Entry Starter.
+- **Customer support replies and helpdesk tracking at a price you choose:** AI Customer Support & Helpdesk Automation Kit 2027.
 - **Teams checking AI output quality:** AI Prompt Engineering & Quality Audit System for Teams.
 - **Checking AI workflow quality:** AI Workflow Quality Kit.
 
 ## Licence, delivery and refunds
 
 - **Licence:** non-exclusive, non-transferable licence for personal or internal business use within one organisation. Resale, sharing or redistribution of the files is not allowed.
-- **Delivery:** digital product files. After payment, Stripe sends a payment receipt by email. If you have not received the files, contact support with your receipt reference.
+- **Delivery:** Digital product files. After payment, email adriantapciuc.uk@yahoo.com with your Stripe receipt to receive your files.
 - **Refunds:** full refund if cancelled before download. If files are faulty, incomplete or not as described, contact support within 14 calendar days of purchase. UK consumer rights for faulty digital content are not affected.
 - **Support:** adriantapciuc.uk@yahoo.com
 
