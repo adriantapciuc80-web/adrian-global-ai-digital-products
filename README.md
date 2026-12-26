@@ -219,6 +219,33 @@ Offline audit tool (Python 3.9+, Windows/macOS/Linux) that reads a subscription 
 - **Refunds:** full refund if cancelled before download. If files are faulty, incomplete or not as described, contact support within 14 calendar days of purchase. UK consumer rights for faulty digital content are not affected.
 - **Support:** adriantapciuc.uk@yahoo.com
 
+## Public announcements and listings
+
+The ADRIAN GLOBAL AI TAPCIUC digital products are also presented on these public pages:
+
+- Main catalogue (Vercel): https://adrian-global-ai-digital-products.vercel.app/
+- Main catalogue (GitHub): https://github.com/adriantapciuc80-web/adrian-global-ai-digital-products
+- International English catalogue (Vercel): https://adrian-global-ai-product-directory.vercel.app/
+- International English catalogue (GitHub): https://github.com/adriantapciuc80-web/adrian-global-ai-product-directory
+- English announcement (GitHub): https://github.com/adriantapciuc80-web/adrian-global-ai-digital-products-announcement
+- English announcement (Telegraph): https://telegra.ph/ADRIAN-GLOBAL-AI-TAPCIUC--Digital-Products-for-Businesses-Available-Worldwide-12-26
+- Product guide: Which product fits your business? (Rentry): https://rentry.co/bmfk2844
+- Directory listing: CurlShip: https://curlship.com/l/20613
+- Directory listing: Listed by Agent: https://listedbyagent.com/p/adrian-global-ai-tapciuc-digital-products
+- Directory listing: built.indie: https://built.indie.pit.world/p/adrian-global-ai-tapciuc
+- Directory listing: DevElif: https://develif.com/s/adrian-global-ai-tapciuc-digital-products
+- Directory listing: PromoteIndex: https://promoteindex.com/p/adrian-global-ai-tapciuc-digital-products
+
+These pages are published by the project. Listing on a directory or platform does not mean that the directory, platform or any third party endorses the products.
+
+## Support the project
+
+If you would like to support ADRIAN GLOBAL AI TAPCIUC, you can make a voluntary contribution: [voluntary project contribution via Stripe](https://buy.stripe.com/8x25kCdQw1Yt8bzcG23oA07). This is a voluntary contribution to the project, not a purchase, and it is not a tax-deductible charity donation.
+
+## International businesses and partnerships
+
+International businesses, including businesses in the Middle East, are welcome to contact adriantapciuc.uk@yahoo.com about purchasing these digital products or about partnership opportunities.
+
 ## About this repository
 
 This repository is a public catalogue. It contains product descriptions, cover images and checkout links only. The paid product files are delivered to buyers after purchase and are not published here.
