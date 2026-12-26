@@ -18,3 +18,8 @@
 ## Support
 
 - Email: adriantapciuc.uk@yahoo.com
+
+## Catalogue
+
+- Product catalogue page: https://adrian-global-ai-digital-products.vercel.app/
+- GitHub catalogue: https://github.com/adriantapciuc80-web/adrian-global-ai-digital-products

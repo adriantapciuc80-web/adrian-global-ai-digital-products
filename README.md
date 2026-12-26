@@ -2,6 +2,8 @@
 
 Practical digital products for small businesses, freelancers, agencies and teams: AI workflow guides, prompt libraries, business templates, trackers and local software. Sold by **UNITED ADMINISTRATION & SERVICES GROUP LTD (Company No. 16927552, England and Wales), trading as ADRIAN GLOBAL AI TAPCIUC**.
 
+**Product catalogue page:** https://adrian-global-ai-digital-products.vercel.app/
+
 Every product is a one-time purchase in GBP with secure checkout through Stripe. Digital download (ZIP with PDF guides, CSV templates and, where stated, software). No subscriptions.
 
 > General business resources, not legal, tax, accounting or financial advice. AI output should be checked by a person before use. No income, sales, views or other results are guaranteed.
@@ -33,7 +35,7 @@ Our existing digital kit for checking the quality of AI workflows. See the produ
 
 ### 2. AI Business Automation Playbook 2027 (Complete Bundle) — £19.00
 
-![AI Business Automation Playbook 2027 (Complete Bundle) cover](covers/playbook-bundle.jpg)
+![AI Business Automation Playbook 2027 (Complete Bundle) cover](https://adrian-global-ai-digital-products.vercel.app/covers/playbook-bundle.jpg)
 
 Complete bundle: the 20-page 2027 AI Business Automation & Growth Playbook (5-pillar framework, 52 structured prompts, 30-day zero-budget roadmap, KPI scorecard) plus 50 additional AI automation prompts with a built-in workflow ROI tracker. ZIP download with PDF, CSV, usage guide and licence.
 
@@ -43,7 +45,7 @@ Complete bundle: the 20-page 2027 AI Business Automation & Growth Playbook (5-pi
 
 ### 3. UK & EU Small Business AI Operations & Prompt Kit — £29.00
 
-![UK & EU Small Business AI Operations & Prompt Kit cover](covers/uk-eu-ops-kit.jpg)
+![UK & EU Small Business AI Operations & Prompt Kit cover](https://adrian-global-ai-digital-products.vercel.app/covers/uk-eu-ops-kit.jpg)
 
 Operations kit for UK and EU small businesses: 14-page AI operations guide, 60 business prompts (sales, client onboarding, customer support, invoicing & operations, compliance checklists) and a 12-month KPI and cash-flow tracker with formulas. ZIP download. General guidance, not legal or tax advice.
 
@@ -53,7 +55,7 @@ Operations kit for UK and EU small businesses: 14-page AI operations guide, 60 b
 
 ### 4. EU Invoice Reconciler (Local CSV & SEPA Reconciliation Software) — £49.00
 
-![EU Invoice Reconciler (Local CSV & SEPA Reconciliation Software) cover](covers/eu-invoice-reconciler.jpg)
+![EU Invoice Reconciler (Local CSV & SEPA Reconciliation Software) cover](https://adrian-global-ai-digital-products.vercel.app/covers/eu-invoice-reconciler.jpg)
 
 Local software (Python 3.9+, Windows/macOS/Linux) that matches invoices to bank payments in EUR, USD and GBP, uses ECB daily reference rates or offline fallback rates, flags overdue, partial, overpaid and duplicate items, and produces HTML, Markdown, CSV and JSON reports with a SHA-256 integrity hash. Includes sample data and sample reports. Runs on your computer; no subscription.
 
@@ -63,7 +65,7 @@ Local software (Python 3.9+, Windows/macOS/Linux) that matches invoices to bank 
 
 ### 5. Freelancer & Agency Client Onboarding & Proposal System — £24.00
 
-![Freelancer & Agency Client Onboarding & Proposal System cover](covers/freelancer-onboarding-system.jpg)
+![Freelancer & Agency Client Onboarding & Proposal System cover](https://adrian-global-ai-digital-products.vercel.app/covers/freelancer-onboarding-system.jpg)
 
 Client onboarding and proposal system for freelancers and small agencies: 23-page guide (discovery calls, scope of work, pricing tiers, milestone billing, revision guardrails, handoff checklists), ready-to-use Proposal, Statement of Work, Change Request and Kickoff Checklist templates, and a client pipeline and project pricing calculator with formulas for margin, effective hourly rate and milestone tracking. ZIP download. General business guidance, not legal advice.
 
@@ -73,7 +75,7 @@ Client onboarding and proposal system for freelancers and small agencies: 23-pag
 
 ### 6. UK Limited Company First-Year Admin & Compliance Organizer — £29.00
 
-![UK Limited Company First-Year Admin & Compliance Organizer cover](covers/uk-ltd-admin-organizer.jpg)
+![UK Limited Company First-Year Admin & Compliance Organizer cover](https://adrian-global-ai-digital-products.vercel.app/covers/uk-ltd-admin-organizer.jpg)
 
 Administrative organizer for new UK limited companies: 17-page guide covering Companies House records, Confirmation Statement (CS01) preparation, annual accounts and CT600 timelines, director expense records, invoice numbering and bookkeeping hygiene, plus a 12-month compliance calendar and checklist and a director expenses and invoice log with formulas. ZIP download. General administrative organisation guidance, not regulated legal, tax or accounting advice.
 
@@ -83,7 +85,7 @@ Administrative organizer for new UK limited companies: 17-page guide covering Co
 
 ### 7. Short-Form Video & Organic Social Growth Playbook (TikTok & YouTube Shorts) — £19.00
 
-![Short-Form Video & Organic Social Growth Playbook (TikTok & YouTube Shorts) cover](covers/short-form-growth-playbook.jpg)
+![Short-Form Video & Organic Social Growth Playbook (TikTok & YouTube Shorts) cover](https://adrian-global-ai-digital-products.vercel.app/covers/short-form-growth-playbook.jpg)
 
 Practical playbook for TikTok and YouTube Shorts: 18-page guide on 9:16 hooks, script pacing, batch production on a zero budget, calls to action that lead to checkout, and retention diagnostics, plus 60 original hooks with 30-second script outlines and a 30-day content calendar and metrics tracker with formulas for engagement, click-through and conversion rates. ZIP download. No views, followers or sales guaranteed.
 
@@ -93,7 +95,7 @@ Practical playbook for TikTok and YouTube Shorts: 18-page guide on 9:16 hooks, s
 
 ### 8. E-Commerce & Digital Store Conversion & Pricing Toolkit — £24.00
 
-![E-Commerce & Digital Store Conversion & Pricing Toolkit cover](covers/ecommerce-conversion-pricing-toolkit.jpg)
+![E-Commerce & Digital Store Conversion & Pricing Toolkit cover](https://adrian-global-ai-digital-products.vercel.app/covers/ecommerce-conversion-pricing-toolkit.jpg)
 
 Conversion and pricing toolkit for small online stores selling digital products: 20-page guide on product positioning, product pages, tier and bundle pricing, discounts, payment fees, margins and breakeven volume, checkout friction audits, Stripe Payment Links funnel optimisation, post-purchase delivery and conversion diagnostics; a pricing tier and margin calculator with formulas for gross/net revenue, card-region fee modelling, bundle elasticity scenarios and breakeven; and a 50-point storefront conversion and trust audit with completion percentages. ZIP download. General business guidance; no sales or conversion results guaranteed.
 
@@ -103,7 +105,7 @@ Conversion and pricing toolkit for small online stores selling digital products:
 
 ### 9. B2B Cold Outreach & Direct-SEPA Invoice Sales Playbook — £34.00
 
-![B2B Cold Outreach & Direct-SEPA Invoice Sales Playbook cover](covers/b2b-outreach-invoice-playbook.jpg)
+![B2B Cold Outreach & Direct-SEPA Invoice Sales Playbook cover](https://adrian-global-ai-digital-products.vercel.app/covers/b2b-outreach-invoice-playbook.jpg)
 
 Playbook for consultants, agencies and service businesses: 20-page guide on defining an offer and ideal client, responsible prospect lists, an overview of compliant B2B prospecting in the UK and EU, cold email and LinkedIn cadences without spam, discovery-to-proposal workflow, and direct bank and SEPA invoicing and payment follow-up; 45 original English outreach and follow-up templates; and a sales pipeline and invoice tracker with formulas for pipeline value by stage, weighted forecast, collection rate and overdue aging. ZIP download. General business guidance, not legal advice; no sales or revenue guaranteed.
 
@@ -113,7 +115,7 @@ Playbook for consultants, agencies and service businesses: 20-page guide on defi
 
 ### 10. AI Prompt Engineering & Quality Audit System for Teams — £29.00
 
-![AI Prompt Engineering & Quality Audit System for Teams cover](covers/ai-prompt-qa-system-teams.jpg)
+![AI Prompt Engineering & Quality Audit System for Teams cover](https://adrian-global-ai-digital-products.vercel.app/covers/ai-prompt-qa-system-teams.jpg)
 
 Quality system for teams using AI assistants: 20-page guide on structured prompt architecture, context and inputs, output formats, hallucination checks, evaluation sets, regression evaluation rubrics, prompt versioning, SOPs, team governance and acceptable use; 80 structured prompt patterns for research, operations, customer support, QA, finance administration and content; and a prompt QA evaluation scorecard with formulas for weighted rubric scoring, pass/fail thresholds and version-over-version quality tracking. ZIP download. AI outputs need human review; no accuracy or productivity results guaranteed.
 
