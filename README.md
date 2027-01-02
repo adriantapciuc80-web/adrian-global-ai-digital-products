@@ -5,7 +5,7 @@ Practical digital products for small businesses, freelancers, agencies and teams
 **Product catalogue page:** https://adrian-global-ai-digital-products.vercel.app/  
 **Sitemap (catalogue and product pages):** https://adrian-global-ai-digital-products.vercel.app/sitemap.xml
 
-Products are digital downloads (ZIP with PDF guides, CSV templates and, where stated, software) with secure checkout through Stripe. Every product is a one-time purchase. Most products have a fixed price and can be paid in GBP or EUR (23 of the 25 products currently offer EUR checkout); the Entry Starter sales kit, the Customer Support kit, the SaaS Subscription & Licence Spend Audit Kit, the Data Cleaning & Quality Check Kit and the Multi-Site Subcontractor Coordination & Compliance Control System let the customer choose the amount (GBP or EUR checkout); the Contract Renewal and Supplier Onboarding kits have separate GBP and EUR checkout links; the IT Asset Inventory and Cybersecurity Readiness kits each have one Stripe checkout link; the Construction Variation, Change Order & Delay Register has one Stripe link; the University Study & Exam Planner has separate GBP (£9.00) and EUR (€11.00) checkout links; the Thesis, Dissertation & Research Writing Organizer lets the customer choose the price (GBP or EUR checkout). No subscriptions.
+Products are digital downloads (ZIP with PDF guides, CSV templates and, where stated, software) with secure checkout through Stripe. Every product is a one-time purchase. Most products have a fixed price and can be paid in GBP or EUR (28 of the 29 products currently offer EUR checkout); the Entry Starter sales kit, the Customer Support kit, the SaaS Subscription & Licence Spend Audit Kit, the Data Cleaning & Quality Check Kit and the Multi-Site Subcontractor Coordination & Compliance Control System let the customer choose the amount (GBP or EUR checkout); the Contract Renewal and Supplier Onboarding kits have separate GBP and EUR checkout links; the IT Asset Inventory and Cybersecurity Readiness kits each have one Stripe checkout link; the Construction Variation, Change Order & Delay Register has one Stripe link; the University Study & Exam Planner has separate GBP (£9.00) and EUR (€11.00) checkout links; the Thesis, Dissertation & Research Writing Organizer lets the customer choose the price (GBP or EUR checkout). Site Diary & Daily Progress Report System and Snagging, Punch List & Practical Completion Handover Kit cost £39.00 / €45.00, and Permit-to-Work, RAMS & Toolbox Talk Register lets the customer choose the price (suggested £29 / €34, minimum £12 / €14). No subscriptions.
 
 > General business resources, not legal, tax, accounting or financial advice. AI output should be checked by a person before use. No income, sales, views or other results are guaranteed.
 
@@ -39,6 +39,9 @@ Products are digital downloads (ZIP with PDF guides, CSV templates and, where st
 | 24 | [SOP & Process Documentation Kit (Offline SOP Builder + Templates)](#sop-process-documentation-kit) | £27.00 / €32.00 | [Buy in GBP](https://buy.stripe.com/8x2bJ0bIogTn9fDcG23oA0I) · [Buy in EUR](https://buy.stripe.com/aFa14m7s8bz3fE19tQ3oA0J) |
 | 25 | [Project & Role Handover Kit (Offline Handover Planner + Templates)](#project-role-handover-kit) | £29.00 / €34.00 | [Buy in GBP](https://buy.stripe.com/3cI14meUAauZ63rdK63oA0K) · [Buy in EUR](https://buy.stripe.com/cNi28q6o446BfE16hE3oA0L) |
 | 26 | [Overdue Invoice & Payment Reminder Kit (Offline Tracker + Templates) — Choose Your Price](#overdue-invoice-payment-reminder-kit) | Choose your price: suggested £15 / €17 (minimum £5 / €6) | [Pay in GBP](https://buy.stripe.com/00waEW4fWgTngI59tQ3oA0M) · [Pay in EUR](https://buy.stripe.com/cNi3cucMs1Yt3Vj49w3oA0N) |
+| 27 | [Site Diary & Daily Progress Report System](#site-diary-daily-progress-report) | £39.00 / €45.00 | [Pay in GBP](https://buy.stripe.com/eVqeVcfYEauZfE16hE3oA0O) · [Pay in EUR](https://buy.stripe.com/8x24gyh2I32xdvT49w3oA0P) |
+| 28 | [Snagging, Punch List & Practical Completion Handover Kit](#snagging-punch-list-practical-completion-handover) | £39.00 / €45.00 | [Pay in GBP](https://buy.stripe.com/6oU8wO7s80Up0J76hE3oA0Q) · [Pay in EUR](https://buy.stripe.com/3cI3cufYEeLf63raxU3oA0R) |
+| 29 | [Permit-to-Work, RAMS & Toolbox Talk Register](#permit-to-work-rams-toolbox-talk-register) | Choose your price: suggested £29 / €34 (minimum £12 / €14) | [Pay in GBP](https://buy.stripe.com/9B6dR8cMsgTn63reOa3oA0S) · [Pay in EUR](https://buy.stripe.com/5kQbJ03bS8mR9fD35s3oA0T) |
 
 <a id="quality-kit"></a>
 
@@ -448,6 +451,51 @@ Help your business keep track of sent invoices and follow up on late payments. T
 **Pay in EUR — choose your price (suggested €17, minimum €6):** https://buy.stripe.com/cNi3cucMs1Yt3Vj49w3oA0N
 **Product page:** https://adrian-global-ai-digital-products.vercel.app/products/overdue-invoice-payment-reminder-kit.html  
 
+<a id="site-diary-daily-progress-report"></a>
+
+### 27. Site Diary & Daily Progress Report System — £39.00 / €45.00
+
+![Site Diary & Daily Progress Report System cover](https://adrian-global-ai-digital-products.vercel.app/covers/site-diary-daily-progress-report.jpg)
+
+Keep a clear daily record of every site. The offline site diary records weather, labour, plant, deliveries, work done, delays, instructions and visitors for each project, flags missing or draft entries, and exports daily progress reports and weekly site summaries. Includes a 14-page PDF guide, an Excel workbook and 6 editable DOCX templates. Digital files sent by email after purchase; no subscription. General templates only, not legal, safety or professional advice. Check your local requirements.
+
+**Who it is for:** Contractors, subcontractors, site managers and project managers who need a consistent daily site record and progress reports for clients, commercial teams or their own project files.  
+**What you receive:** ZIP download with the offline HTML tool, a 14-page A4 guide (PDF), 6 editable DOCX templates, an XLSX workbook, fictional example files, a cover image and README-and-License.txt.
+
+**Buy in GBP — £39.00, one-time:** https://buy.stripe.com/eVqeVcfYEauZfE16hE3oA0O  
+**Buy in EUR — €45.00, one-time:** https://buy.stripe.com/8x24gyh2I32xdvT49w3oA0P  
+**Product page:** https://adrian-global-ai-digital-products.vercel.app/products/site-diary-daily-progress-report.html  
+
+<a id="snagging-punch-list-practical-completion-handover"></a>
+
+### 28. Snagging, Punch List & Practical Completion Handover Kit — £39.00 / €45.00
+
+![Snagging, Punch List & Practical Completion Handover Kit cover](https://adrian-global-ai-digital-products.vercel.app/covers/snagging-punch-list-practical-completion-handover.jpg)
+
+Close out snags before handover. The offline tracker records snags and punch-list items by location, trade, priority, due date and status, records inspections and handover checklist items, shows a handover readiness result, and exports punch lists and handover packs. Includes a 14-page PDF guide, an Excel workbook and 6 editable DOCX templates. Digital files sent by email after purchase; no subscription. General templates only, not legal, safety or professional advice. Check your local requirements.
+
+**Who it is for:** Contractors, subcontractors, site managers, project managers and quantity surveyors preparing areas or projects for practical completion and handover.  
+**What you receive:** ZIP download with the offline HTML tool, a 14-page A4 guide (PDF), 6 editable DOCX templates, an XLSX workbook, fictional example files, a cover image and README-and-License.txt.
+
+**Buy in GBP — £39.00, one-time:** https://buy.stripe.com/6oU8wO7s80Up0J76hE3oA0Q  
+**Buy in EUR — €45.00, one-time:** https://buy.stripe.com/3cI3cufYEeLf63raxU3oA0R  
+**Product page:** https://adrian-global-ai-digital-products.vercel.app/products/snagging-punch-list-practical-completion-handover.html  
+
+<a id="permit-to-work-rams-toolbox-talk-register"></a>
+
+### 29. Permit-to-Work, RAMS & Toolbox Talk Register — Choose your price: suggested £29 / €34 (minimum £12 / €14)
+
+![Permit-to-Work, RAMS & Toolbox Talk Register cover](https://adrian-global-ai-digital-products.vercel.app/covers/permit-to-work-rams-toolbox-talk-register.jpg)
+
+Keep RAMS, permits to work and toolbox talks in one offline register. It tracks RAMS review dates and briefing status, permit validity and closure, and toolbox talk attendance, and flags items that need action or attention. Includes a 14-page PDF guide, an Excel workbook and 6 editable DOCX templates. Digital files sent by email after purchase; no subscription. General templates only, not legal, safety or professional advice. Check your local requirements.
+
+**Who it is for:** Site managers, H&S officers, project managers, contractors and subcontractors who keep records of risk assessments and method statements, permits to work and toolbox talks.  
+**What you receive:** ZIP download with the offline HTML tool, a 14-page A4 guide (PDF), 6 editable DOCX templates, an XLSX workbook, fictional example files, a cover image and README-and-License.txt.
+
+**Pay in GBP — choose your price (suggested £29, minimum £12):** https://buy.stripe.com/9B6dR8cMsgTn63reOa3oA0S  
+**Pay in EUR — choose your price (suggested €34, minimum €14):** https://buy.stripe.com/5kQbJ03bS8mR9fD35s3oA0T  
+**Product page:** https://adrian-global-ai-digital-products.vercel.app/products/permit-to-work-rams-toolbox-talk-register.html  
+
 ## Which product fits which need?
 
 - **Starting with AI in a small business:** AI Business Automation Playbook 2027 (Complete Bundle).
@@ -476,6 +524,9 @@ Help your business keep track of sent invoices and follow up on late payments. T
 - **Writing and maintaining standard operating procedures:** SOP & Process Documentation Kit.
 - **Handing over a project or role:** Project & Role Handover Kit.
 - **Tracking sent invoices and preparing payment reminders:** Overdue Invoice & Payment Reminder Kit.
+- **Keeping daily site records and preparing progress reports:** Site Diary & Daily Progress Report System.
+- **Closing out snags and preparing for practical completion:** Snagging, Punch List & Practical Completion Handover Kit.
+- **Keeping RAMS, permit-to-work and toolbox talk records:** Permit-to-Work, RAMS & Toolbox Talk Register.
 
 ## Licence, delivery and refunds
 
