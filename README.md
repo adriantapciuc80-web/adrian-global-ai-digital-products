@@ -508,10 +508,6 @@ The ADRIAN GLOBAL AI TAPCIUC digital products are also presented on these public
 
 These pages are published by the project. Listing on a directory or platform does not mean that the directory, platform or any third party endorses the products.
 
-## Support the project
-
-If you would like to support ADRIAN GLOBAL AI TAPCIUC, you can make a voluntary contribution: [voluntary project contribution via Stripe](https://buy.stripe.com/8x25kCdQw1Yt8bzcG23oA07). This is a voluntary contribution to the project, not a purchase, and it is not a tax-deductible charity donation.
-
 ## Support our work (optional)
 
 If our free resources helped you, you can support ADRIAN GLOBAL AI TAPCIUC with a voluntary contribution via PayPal. This is not a charitable donation and does not buy a product; to buy a product, use its checkout link.
