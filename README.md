@@ -38,6 +38,7 @@ Products are digital downloads (ZIP with PDF guides, CSV templates and, where st
 | 23 | [Stock Control & Reorder Planner (Offline Browser Tool + Templates)](#stock-control-reorder-planner) | £29.00 / €34.00 | [Buy in GBP](https://buy.stripe.com/aFa7sK9Agbz3fE18pM3oA0G) · [Buy in EUR](https://buy.stripe.com/dRm7sK13K46BbnL6hE3oA0H) |
 | 24 | [SOP & Process Documentation Kit (Offline SOP Builder + Templates)](#sop-process-documentation-kit) | £27.00 / €32.00 | [Buy in GBP](https://buy.stripe.com/8x2bJ0bIogTn9fDcG23oA0I) · [Buy in EUR](https://buy.stripe.com/aFa14m7s8bz3fE19tQ3oA0J) |
 | 25 | [Project & Role Handover Kit (Offline Handover Planner + Templates)](#project-role-handover-kit) | £29.00 / €34.00 | [Buy in GBP](https://buy.stripe.com/3cI14meUAauZ63rdK63oA0K) · [Buy in EUR](https://buy.stripe.com/cNi28q6o446BfE16hE3oA0L) |
+| 26 | [Overdue Invoice & Payment Reminder Kit (Offline Tracker + Templates) — Choose Your Price](#overdue-invoice-payment-reminder-kit) | Choose your price: suggested £15 / €17 (minimum £5 / €6) | [Pay in GBP](https://buy.stripe.com/00waEW4fWgTngI59tQ3oA0M) · [Pay in EUR](https://buy.stripe.com/cNi3cucMs1Yt3Vj49w3oA0N) |
 
 <a id="quality-kit"></a>
 
@@ -434,6 +435,19 @@ Offline browser planner for project, role, temporary cover and client project ha
 **Buy in EUR — €34.00, one-time:** https://buy.stripe.com/cNi28q6o446BfE16hE3oA0L
 **Product page:** https://adrian-global-ai-digital-products.vercel.app/products/project-role-handover-kit.html  
 
+### 26. Overdue Invoice & Payment Reminder Kit (Offline Tracker + Templates) — Choose Your Price
+
+![Overdue Invoice & Payment Reminder Kit (Offline Tracker + Templates) — Choose Your Price cover](https://adrian-global-ai-digital-products.vercel.app/covers/overdue-invoice-payment-reminder-kit.jpg)
+
+Help your business keep track of sent invoices and follow up on late payments. The offline browser tracker and the Excel workbook calculate outstanding amounts and show which reminders are due. The kit includes 10 editable Word templates and a 5-page English guide. The customer reviews and sends every reminder: the kit does not send messages automatically and does not connect to accounting software or banks. General administrative templates only; not legal, debt-collection or accounting advice. No payment results are guaranteed.
+
+**Who it is for:** Freelancers, small businesses and agencies that send invoices and want a simple, consistent way to track payments and prepare reminders.  
+**What you receive:** ZIP download with one offline HTML tracker, one XLSX workbook, ten DOCX templates, one PDF guide (5 pages), fictional example exports, and a README with a single-business licence.
+
+**Pay in GBP — choose your price (suggested £15, minimum £5):** https://buy.stripe.com/00waEW4fWgTngI59tQ3oA0M  
+**Pay in EUR — choose your price (suggested €17, minimum €6):** https://buy.stripe.com/cNi3cucMs1Yt3Vj49w3oA0N
+**Product page:** https://adrian-global-ai-digital-products.vercel.app/products/overdue-invoice-payment-reminder-kit.html  
+
 ## Which product fits which need?
 
 - **Starting with AI in a small business:** AI Business Automation Playbook 2027 (Complete Bundle).
@@ -461,6 +475,7 @@ Offline browser planner for project, role, temporary cover and client project ha
 - **Knowing when to reorder stock and how much to order:** Stock Control & Reorder Planner.
 - **Writing and maintaining standard operating procedures:** SOP & Process Documentation Kit.
 - **Handing over a project or role:** Project & Role Handover Kit.
+- **Tracking sent invoices and preparing payment reminders:** Overdue Invoice & Payment Reminder Kit.
 
 ## Licence, delivery and refunds
 
